@@ -1,4 +1,4 @@
-# How To Play **[ALPHA]**
+# How To Play
 **TL;DR:** Turns last for 5 seconds and you can select a move to execute during this time. Some moves cost SP which is gained by doing nothing during a turn. Once you have 100SP, you can activate supernova to kill everyone and win the game.
 ***
 ## Join A Game
